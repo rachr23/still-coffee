@@ -1,0 +1,2 @@
+import { defineConfig } from 'vitepress'
+export default defineConfig({title:'Still Coffee — IS117',description:'A minimalist coffee shop and IS117 group project',base:'/still-coffee/',themeConfig:{nav:[{text:'Home',link:'/'},{text:'Shop',link:'/shop/index.html'}],sidebar:[{text:'Project record',items:[{text:'Research',link:'/research'},{text:'Plan',link:'/plan'},{text:'Build and checks',link:'/checks'}]}]}})
