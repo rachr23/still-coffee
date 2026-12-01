@@ -73,4 +73,4 @@ AI assisted in drafting personas, comparisons, feature ideas and research docume
 - [Shared Research record](https://rachr23.github.io/still-coffee/research)
 - [Storefront](https://rachr23.github.io/still-coffee/shop/index.html)
 - [Repository](https://github.com/rachr23/still-coffee)
-- Feedback issue: pending actual peer review (see repository Issues).
+- [Feedback issue](https://github.com/rachr23/still-coffee/issues/1) — awaiting actual peer review.
