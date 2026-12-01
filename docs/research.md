@@ -7,7 +7,7 @@
 | Member | GitHub | Contribution |
 | --- | --- | --- |
 | Rachell Rivera | [rachr23](https://github.com/rachr23) | Initiated the coffee-shop concept, selected the brown minimalist direction and requested AI-assisted prototype and research development. Source review and testing by the student remain to be confirmed. |
-| Derline | Pending username and full name | Individual research, checks and decisions to be confirmed by Derline. |
+| Derline Cosmeus | [starlynn73](https://github.com/starlynn73) | Individual research, checks and decisions to be confirmed by Derline. |
 
 ## Three relevant sites
 
