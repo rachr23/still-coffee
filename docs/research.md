@@ -7,7 +7,7 @@
 | Member | GitHub | Contribution |
 | --- | --- | --- |
 | Rachell Rivera | [rachr23](https://github.com/rachr23) | Initiated the coffee-shop concept, selected the brown minimalist direction and requested AI-assisted prototype and research development. Source review and testing by the student remain to be confirmed. |
-| Derline Cosmeus | [starlynn73](https://github.com/starlynn73) | Selected the menu-first approach for Version B, directed AI-assisted implementation and refinements, and performed browser testing and regression checks. Independent source verification remains pending. |
+| Derline Cosmeus | [starlynn73](https://github.com/starlynn73) | Selected the menu-first approach for Version B, directed AI-assisted implementation and refinements, and performed browser testing and regression checks. Approved supplemental AI-assisted customer and competitor research and planning documentation. Independent student source verification remains pending. |
 
 ## Three relevant sites
 
@@ -19,12 +19,14 @@ Sources accessed November 30, 2026. Observations concern the accessible page con
 | [Gregorys Coffee ordering page](https://order.online/store/gregorys-coffee-gc22-531390) | Featured items, prices, cart, pickup/delivery and categories for coffee, matcha, tea and food. | Directly relevant to a café ordering interface. This location-specific page is powered by DoorDash. |
 | [Peet's Coffee menu](https://wnam-cdn.menuweb.menu/storage/media/companies_menu_pdf/114775038/peets-coffee-san-jose-menu.pdf) | Groups drinks and baked goods under product headings and lists some prices. | Relevant to menu organization. This is a third-party PDF listing, not an official interactive ordering site; categories are sometimes inconsistent, so it is supporting evidence only. |
 
+**Supplemental competitor evidence:** Peet's official [Food & Bakery page](https://faq.peets.com/hc/en-us/articles/53402602695572-Food-Bakery) confirms that its cafés offer bakery and breakfast products alongside drinks, with offerings varying by location. This supports our pastry category; the original third-party menu remains supporting evidence for organization. AI-assisted review: December 7, 2026; student verification pending.
+
 ## Two product presentation approaches
 
 - **Menu-first:** Categories, descriptions, prices and ordering controls are immediately accessible. Useful for a visitor who knows what they want, but provides less space for brand storytelling.
 - **Brand-first:** Introduces atmosphere and brand personality before products. Useful for discovery, but can add scrolling for returning customers.
 
-**Proposed direction:** A short brand hero with a direct menu link followed by a filterable menu, combining both approaches. Teammate confirmation is pending.
+**Design hypothesis:** The original short hero followed by a filterable menu is Version A. Derline selected Version B to place the menu and bag before the brand story. Both retain the same brand, products and prices. B may reduce scrolling to reach products; A may better introduce the brand. Neither advantage has been established by comparative testing, and the team launch decision is pending.
 
 ## Two possible customers
 
@@ -39,6 +41,12 @@ These are hypothetical personas, not interviewed or roleplayed customers.
 
 **Selected persona:** Alex. **Task:** Find a drink costing no more than $6, add it to the bag and complete a simulated checkout.
 
+### Supporting customer research
+
+Tam et al. (2017) surveyed 653 students at an Australian urban university. The study identified taste, value, convenience and cost as important purchasing considerations, with hot drinks among frequently purchased items. This supports our focus on affordable drinks, visible prices and convenient browsing. The convenience sample does not establish NJIT students' preferences, the $6 threshold or which design performs better.
+
+Source: [Tam et al., Nutrition, 37, 7–13](https://www.sciencedirect.com/science/article/pii/S0899900716301277) ([PubMed record](https://pubmed.ncbi.nlm.nih.gov/28359366/)). AI-assisted review of accessible abstract and publisher material: December 7, 2026; student verification pending.
+
 ## Observation → feature → assumption → test
 
 | Observation | Prototype feature | Assumption | Planned test |
@@ -48,7 +56,7 @@ These are hypothetical personas, not interviewed or roleplayed customers.
 | Peet's listing separates types of food and drinks. | Organized menu cards and pastry category. | Grouping reduces confusion. | Ask a visitor to locate a pastry without help. |
 | Gregorys provides ordering and a cart. | Bag, quantity removal, total and simulated checkout. | Customers want to review an order before confirming. | Add two drinks, remove one, verify total and complete demo checkout. |
 
-Tests are planned, not completed. Record time, success, errors and feedback; do not collect personal or payment information.
+These research assumption tests with outside participants are planned, not completed; individual Version B functional checks are recorded in Build and Checks. Record time, success, errors and feedback; do not collect personal or payment information.
 
 ## Brand Studio
 
@@ -66,7 +74,7 @@ A peer must open a source, question an assumption and record feedback. Pending a
 
 ## AI verification
 
-AI assisted in drafting personas, comparisons, feature ideas and research documentation. The three linked sources were reopened on November 30, 2026 and their accessible text supports the observations above. This was an AI-assisted source check, not independent student or teammate verification. The team should open the sources and confirm the comparisons. No customer interviews or test results are invented. No audio or AI customer feature is included.
+AI assisted in drafting personas, comparisons, feature ideas and research documentation. The three linked sources were reopened on November 30, 2026 and their accessible text supports the observations above. This was an AI-assisted source check, not independent student or teammate verification. The team should open the sources and confirm the comparisons. Supplemental sources were reviewed with AI assistance on December 7, 2026 and approved for inclusion by Derline; independent student verification remains pending. No customer interviews or test results are invented. No audio or AI customer feature is included.
 
 ## Submission links
 
@@ -75,6 +83,3 @@ AI assisted in drafting personas, comparisons, feature ideas and research docume
 - [Repository](https://github.com/rachr23/still-coffee)
 - [Feedback issue](https://github.com/rachr23/still-coffee/issues/1) — awaiting actual peer review.
 
-## Version B research application — December 7, 2026
-
-Derline selected the menu-first alternative to support Alex, the hypothetical college student looking for an affordable drink between classes. Version B puts the menu and shopping bag before the brand story while retaining the same products, prices, colors, typography and honest demo messaging. Faster ordering is a hypothesis, not a measured comparative result. The independent source review and peer feedback issue remain open.
