@@ -7,7 +7,7 @@
 | Member | GitHub | Contribution |
 | --- | --- | --- |
 | Rachell Rivera | [rachr23](https://github.com/rachr23) | Initiated the coffee-shop concept, selected the brown minimalist direction and requested AI-assisted prototype and research development. Source review and testing by the student remain to be confirmed. |
-| Derline Cosmeus | [starlynn73](https://github.com/starlynn73) | Selected the menu-first approach for Version B, directed AI-assisted implementation and refinements, and performed browser testing and regression checks. Approved supplemental AI-assisted customer and competitor research and planning documentation. Independent student source verification remains pending. |
+| Derline Cosmeus | [starlynn73](https://github.com/starlynn73) | Independently reviewed all seven original and supplemental sources on December 7, 2026, evaluated their relevance and identified limitations. Selected the menu-first approach for Version B, directed AI-assisted development and refinements, and conducted browser testing and regression checks. |
 
 ## Three relevant sites
 
@@ -19,7 +19,7 @@ Sources accessed November 30, 2026. Observations concern the accessible page con
 | [Gregorys Coffee ordering page](https://order.online/store/gregorys-coffee-gc22-531390) | Featured items, prices, cart, pickup/delivery and categories for coffee, matcha, tea and food. | Directly relevant to a café ordering interface. This location-specific page is powered by DoorDash. |
 | [Peet's Coffee menu](https://wnam-cdn.menuweb.menu/storage/media/companies_menu_pdf/114775038/peets-coffee-san-jose-menu.pdf) | Groups drinks and baked goods under product headings and lists some prices. | Relevant to menu organization. This is a third-party PDF listing, not an official interactive ordering site; categories are sometimes inconsistent, so it is supporting evidence only. |
 
-**Supplemental competitor evidence:** Peet's official [Food & Bakery page](https://faq.peets.com/hc/en-us/articles/53402602695572-Food-Bakery) confirms that its cafés offer bakery and breakfast products alongside drinks, with offerings varying by location. This supports our pastry category; the original third-party menu remains supporting evidence for organization. AI-assisted review: December 7, 2026; student verification pending.
+**Supplemental competitor evidence:** Peet's official [Food & Bakery page](https://faq.peets.com/hc/en-us/articles/53402602695572-Food-Bakery) discusses bakery freshness, availability and food offerings. This supports including pastries alongside beverages, but does not establish the effectiveness of product categories or navigation. The original third-party menu remains supporting evidence for organization. AI-assisted review and independent review by Derline: December 7, 2026.
 
 ## Two product presentation approaches
 
@@ -41,11 +41,13 @@ These are hypothetical personas, not interviewed or roleplayed customers.
 
 **Selected persona:** Alex. **Task:** Find a drink costing no more than $6, add it to the bag and complete a simulated checkout.
 
-### Supporting customer research
+### Target customer research
 
-Tam et al. (2017) surveyed 653 students at an Australian urban university. The study identified taste, value, convenience and cost as important purchasing considerations, with hot drinks among frequently purchased items. This supports our focus on affordable drinks, visible prices and convenient browsing. The convenience sample does not establish NJIT students' preferences, the $6 threshold or which design performs better.
+Our selected customer is a college student who wants to find an affordable drink between classes. Affordability and convenience are customer assumptions rather than confirmed research findings.
 
-Source: [Tam et al., Nutrition, 37, 7–13](https://www.sciencedirect.com/science/article/pii/S0899900716301277) ([PubMed record](https://pubmed.ncbi.nlm.nih.gov/28359366/)). AI-assisted review of accessible abstract and publisher material: December 7, 2026; student verification pending.
+Tam et al. (2017) was initially considered during AI-assisted research. After independently reviewing the article on December 7, 2026, Derline determined that it was not relevant to our selected target customer and should not be used as supporting evidence. The target customer remains unchanged; the assumptions will be evaluated through additional research and usability testing.
+
+Reviewed but not accepted as supporting evidence: [Tam et al. (2017), PubMed record](https://pubmed.ncbi.nlm.nih.gov/28359366/) ([publisher article](https://www.sciencedirect.com/science/article/pii/S0899900716301277)).
 
 ## Observation → feature → assumption → test
 
@@ -74,7 +76,25 @@ A peer must open a source, question an assumption and record feedback. Pending a
 
 ## AI verification
 
-AI assisted in drafting personas, comparisons, feature ideas and research documentation. The three linked sources were reopened on November 30, 2026 and their accessible text supports the observations above. This was an AI-assisted source check, not independent student or teammate verification. The team should open the sources and confirm the comparisons. Supplemental sources were reviewed with AI assistance on December 7, 2026 and approved for inclusion by Derline; independent student verification remains pending. No customer interviews or test results are invented. No audio or AI customer feature is included.
+AI assisted in drafting personas, comparisons, feature ideas and research documentation. The original three sources were reviewed with AI assistance on November 30, 2026; supplemental sources were reviewed with AI assistance on December 7, 2026. Derline subsequently completed an independent review. No customer interviews or test results are invented. No audio or AI customer feature is included.
+
+### Independent source verification — Derline Cosmeus
+
+**Review date:** December 7, 2026
+
+Derline personally reviewed all seven sources and assessed whether they supported the existing observations and design decisions.
+
+| Source | Assessment | Review outcome |
+| --- | --- | --- |
+| [Blue Bottle Coffee](https://bluebottlecoffee.com/us/eng) | Fully supports | Accepted existing observations; detailed personal notes not supplied. |
+| [Gregorys Coffee](https://order.online/store/gregorys-coffee-gc22-531390) | Fully supports | Accepted existing observations; detailed personal notes not supplied. |
+| [Peet's Coffee menu PDF](https://wnam-cdn.menuweb.menu/storage/media/companies_menu_pdf/114775038/peets-coffee-san-jose-menu.pdf) | Fully supports | Accepted existing observations; detailed personal notes not supplied. |
+| [Tam et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28359366/) | Does not support | Derline determined that the article was not relevant to the selected target customer. |
+| [Peet's Food & Bakery](https://faq.peets.com/hc/en-us/articles/53402602695572-Food-Bakery) | Partially supports | Discusses bakery freshness, availability and food offerings; does not establish menu organization effectiveness. |
+| [MDN Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API) | Fully supports | Explains storing information for later use, supporting bag persistence after refresh. |
+| [W3C Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/) | Fully supports | Supports keyboard accessibility when navigating and interacting with the website. |
+
+Claims were reconsidered based on source relevance and limitations. Five sources were accepted, one partially accepted and one rejected as supporting evidence. Rachell's independent verification, peer feedback and outstanding team decisions remain unconfirmed.
 
 ## Submission links
 
