@@ -38,7 +38,8 @@ Derline directed the design and refinements, tested the browser preview, reporte
 
 ### Remaining team requirements
 
-- [ ] Independently verify research sources and complete peer feedback issue #1.
+- [x] Derline independently reviewed all seven research and technical sources on December 7, 2026; see [Research](/research).
+- [ ] Confirm Rachell's independent source verification, seek additional relevant target customer evidence and complete peer feedback issue #1.
 - [ ] Confirm owner/reviewer assignments and have a peer explain the task back.
 - [ ] Obtain approval for any shared functionality needed for a fair comparison; test A and B with the same uncoached outside classmate task.
 - [ ] Publish both versions only after approval, record actual comparative results and team launch decision.
