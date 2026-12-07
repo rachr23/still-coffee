@@ -20,3 +20,18 @@
 **Privacy:** No real payment processing, accounts or collection of customer information. **Measurement plan:** Ask classmates to locate and add a drink without help; record successes and blockers in a spreadsheet.
 
 **Peer feedback and team decisions:** Pending actual reviewer input. We will record observations and revisions here.
+
+## Version B development plan and decisions — December 7, 2026
+
+The selected customer is Alex, a college student seeking a drink costing $6 or less. The finish state is a confirmed simulated order with an empty bag and a saved order record. Version A retains the short brand hero before the menu; Version B prioritizes the menu, bag and history before storytelling. Both use HTML, CSS and JavaScript; reusing the existing implementation avoids introducing a separate framework. VitePress and GitHub Pages remain the documentation and hosting tools.
+
+| User story | Steps and expected result |
+| --- | --- |
+| Find an affordable drink | Select Tea, inspect prices and choose a drink at or below $6; only tea items appear under Tea. |
+| Manage my bag | Add two vanilla lattes ($10), remove one ($5), refresh; the remaining latte and total persist in B. |
+| Complete a demo order | Checkout with an item, refresh; confirmation is shown at checkout, bag remains empty and order history retains the order in B. |
+| Use keyboard and phone | At phone width inspect layout; use Tab and Enter to reach product controls and remove items; focus remains visible. |
+
+Version B saves bag quantities and completed demo orders in version-specific localStorage. No personal or payment information is collected. Storage is browser-local, not a server database. Version A is unchanged; comparable persistence in A requires team approval before final A/B testing.
+
+Derline owns Version B development and has performed browser checks; Rachell is the proposed reviewer of B, subject to confirmation. Rachell owns the original A prototype; Derline is the proposed reviewer of A. Independent classmate task explanation and review are pending. Record uncoached task completion (success/failure) in a spreadsheet for both versions; do not claim comparative results before testing.
