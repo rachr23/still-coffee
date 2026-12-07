@@ -7,7 +7,7 @@
 | Member | GitHub | Contribution |
 | --- | --- | --- |
 | Rachell Rivera | [rachr23](https://github.com/rachr23) | Initiated the coffee-shop concept, selected the brown minimalist direction and requested AI-assisted prototype and research development. Source review and testing by the student remain to be confirmed. |
-| Derline Cosmeus | [starlynn73](https://github.com/starlynn73) | Individual research, checks and decisions to be confirmed by Derline. |
+| Derline Cosmeus | [starlynn73](https://github.com/starlynn73) | Selected the menu-first approach for Version B, directed AI-assisted implementation and refinements, and performed browser testing and regression checks. Independent source verification remains pending. |
 
 ## Three relevant sites
 
@@ -74,3 +74,7 @@ AI assisted in drafting personas, comparisons, feature ideas and research docume
 - [Storefront](https://rachr23.github.io/still-coffee/shop/index.html)
 - [Repository](https://github.com/rachr23/still-coffee)
 - [Feedback issue](https://github.com/rachr23/still-coffee/issues/1) — awaiting actual peer review.
+
+## Version B research application — December 7, 2026
+
+Derline selected the menu-first alternative to support Alex, the hypothetical college student looking for an affordable drink between classes. Version B puts the menu and shopping bag before the brand story while retaining the same products, prices, colors, typography and honest demo messaging. Faster ordering is a hypothesis, not a measured comparative result. The independent source review and peer feedback issue remain open.
