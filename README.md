@@ -2,7 +2,8 @@
 
 A fictional minimalist coffee-shop website and IS117 group project.
 
-- Website: https://rachr23.github.io/still-coffee/shop/index.html
+- [Version A — Brand-first website](https://rachr23.github.io/still-coffee/shop/index.html)
+- [Version B — Menu-first website](https://rachr23.github.io/still-coffee/shop/version-b.html)
 - Project documentation: https://rachr23.github.io/still-coffee/
 
 The shopping experience is a classroom prototype: no real payments or customer information are collected.
